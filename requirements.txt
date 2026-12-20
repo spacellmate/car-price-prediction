@@ -1,0 +1,5 @@
+streamlit>=1.32,<2
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.3.5
+matplotlib>=3.8,<4
